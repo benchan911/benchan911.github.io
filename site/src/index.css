@@ -40,6 +40,7 @@ section { padding-block: 80px; }
 .hero { text-align: center; }
 .hero h1 { font-size: clamp(44px, 9vw, 120px); letter-spacing: -.03em; }
 .role { font-size: clamp(19px, 2.2vw, 28px); line-height: 1.35; margin: 18px 0 0; text-wrap: balance; }
+.portrait { display: block; width: clamp(180px, 20vw, 240px); height: auto; margin: 0 auto 20px; padding: 5px; border-radius: 50%; background: linear-gradient(155deg, #34e5a0, #fff 50%, #8b3df5); }
 .hero .icons { justify-content: center; margin: 0 0 12px; }
 .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 .button { display: inline-block; min-height: 44px; padding: 9px 20px; border: 1px solid currentColor; border-radius: 4px; background: none; color: #fff; font-weight: 600; text-decoration: none; transition: transform .15s; }

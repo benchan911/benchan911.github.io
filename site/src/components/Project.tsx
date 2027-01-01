@@ -46,10 +46,11 @@ export default function Project() {
     <section id="projects">
       <div className="wrap">
         <h2>Projects</h2>
-        <div className="filters" role="group" aria-label="Filter projects by tool">
+        {projects.length === 0 && <p className="muted">Coming soon.</p>}
+        {projects.length > 0 && <div className="filters" role="group" aria-label="Filter projects by tool">
           <button aria-pressed={!tool} onClick={() => setTool('')}>All</button>
           {tools.map((t) => <button key={t} aria-pressed={tool === t} onClick={() => setTool(tool === t ? '' : t)}>{t}</button>)}
-        </div>
+        </div>}
         <div className="projects">
           {projects.filter((p) => !tool || p.tools.includes(tool)).map((p) => (
             <article key={p.title}>

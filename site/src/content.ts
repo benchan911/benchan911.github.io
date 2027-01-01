@@ -23,52 +23,11 @@ export const role = 'Business Architecture Specialist, moving into data engineer
 
 export type Art = 'weather' | 'groups' | 'services';
 
+// Empty for now. Each project added here becomes a card, and its tools become filters.
+// The first three, written out in full, are in the Git history at commit 853c4d2.
 export const projects: {
   title: string; art: Art; url: string; meta: string; summary: string; steps: string[]; tools: string[];
-}[] = [
-  {
-    title: 'Weather nowcasting from live sensor data',
-    art: 'weather',
-    url: 'https://github.com/Benchan911/cs3237_weather_nowcasting',
-    meta: 'Team of four, National University of Singapore, 2020',
-    summary: 'Predicts rain in Singapore one hour ahead. The team reported 90.4% precision and 90.4% recall on test data.',
-    steps: [
-      'SensorTag readings arrive through an MQTT broker on a Raspberry Pi',
-      'Hourly readings are kept in MongoDB',
-      'WeatherAPI fills in what the sensor can’t measure, and radar images are added',
-      'An LSTM reads the sensor data and a CNN reads the radar',
-    ],
-    tools: ['Python', 'MQTT', 'MongoDB', 'TensorFlow'],
-  },
-  {
-    title: 'Fren-Z: grouping students by interest',
-    art: 'groups',
-    url: 'https://github.com/Benchan911/Fren-Z',
-    meta: 'Makerthon 2022',
-    summary: 'A notebook that turns a list of people and their interests into friendship groups of four to six.',
-    steps: [
-      'Read each person’s top three interests from a CSV',
-      'Encode them against 12 interest categories',
-      'Cluster with constrained k-means, so no group is too small or too large',
-      'Export the groups and chart what each has in common',
-    ],
-    tools: ['Python', 'NumPy', 'k-means', 'seaborn'],
-  },
-  {
-    title: 'CarePets: documenting four services',
-    art: 'services',
-    url: 'https://github.com/Benchan911/PetStore',
-    meta: 'Team project, 2026',
-    summary: 'A marketplace that matches pet owners with caretakers. I wrote the OpenAPI specification for the backend.',
-    steps: [
-      'One nginx gateway receives every request',
-      'Four Flask services handle sign-in, users, pets and bookings',
-      'Postgres, hosted on Supabase, holds the data',
-      'The OpenAPI file describes the backend API in one place',
-    ],
-    tools: ['Python', 'OpenAPI', 'Postgres', 'Docker'],
-  },
-];
+}[] = [];
 
 export const expertise = [
   {
