@@ -1,0 +1,35 @@
+[
+ {
+  "economy": "Singapore",
+  "code": "SGP",
+  "indicator": "GDP growth (annual %)",
+  "values": [
+   "9.7568044629903",
+   "4.10800021897151",
+   "1.82140694115385",
+   "4.38802362461865"
+  ]
+ },
+ {
+  "economy": "Singapore",
+  "code": "SGP",
+  "indicator": "Electric power consumption (kWh per capita)",
+  "values": [
+   "10220.4685888096",
+   "10143.4764668295",
+   "..",
+   ".."
+  ]
+ },
+ {
+  "economy": "Singapore",
+  "code": "SGP",
+  "indicator": "Fertility rate, total (births per woman)",
+  "values": [
+   "1.12",
+   "1.04",
+   "0.97",
+   ".."
+  ]
+ }
+]

@@ -1,0 +1,100 @@
+// All the words on the site live here.
+
+export const links = {
+  github: 'https://github.com/Benchan911',
+  linkedin: 'https://www.linkedin.com/in/benjamin-b-chan/',
+  email: 'benjamin.b.chan.learn@outlook.com',
+  dataset: 'https://github.com/Benchan911/Dataset',
+};
+
+export const nav = [
+  ['Pipeline', 'pipeline'],
+  ['Projects', 'projects'],
+  ['Expertise', 'expertise'],
+  ['History', 'history'],
+  ['Contact', 'contact'],
+] as const;
+
+export type Art = 'weather' | 'groups' | 'services';
+
+export const projects: {
+  title: string; art: Art; url: string; meta: string; summary: string; steps: string[]; tools: string[];
+}[] = [
+  {
+    title: 'Weather nowcasting from live sensor data',
+    art: 'weather',
+    url: 'https://github.com/Benchan911/cs3237_weather_nowcasting',
+    meta: 'Team of four, National University of Singapore, 2020',
+    summary: 'Predicts rain in Singapore one hour ahead. The team reported 90.4% precision and 90.4% recall on test data.',
+    steps: [
+      'SensorTag readings arrive through an MQTT broker on a Raspberry Pi',
+      'Hourly readings are kept in MongoDB',
+      'WeatherAPI fills in what the sensor can’t measure, and radar images are added',
+      'An LSTM reads the sensor data and a CNN reads the radar',
+    ],
+    tools: ['Python', 'MQTT', 'MongoDB', 'TensorFlow'],
+  },
+  {
+    title: 'Fren-Z: grouping students by interest',
+    art: 'groups',
+    url: 'https://github.com/Benchan911/Fren-Z',
+    meta: 'Makerthon 2022',
+    summary: 'A notebook that turns a list of people and their interests into friendship groups of four to six.',
+    steps: [
+      'Read each person’s top three interests from a CSV',
+      'Encode them against 12 interest categories',
+      'Cluster with constrained k-means, so no group is too small or too large',
+      'Export the groups and chart what each has in common',
+    ],
+    tools: ['Python', 'NumPy', 'k-means', 'seaborn'],
+  },
+  {
+    title: 'CarePets: documenting four services',
+    art: 'services',
+    url: 'https://github.com/Benchan911/PetStore',
+    meta: 'Team project, 2026',
+    summary: 'A marketplace that matches pet owners with caretakers. I wrote the OpenAPI specification for the backend.',
+    steps: [
+      'One nginx gateway receives every request',
+      'Four Flask services handle sign-in, users, pets and bookings',
+      'Postgres, hosted on Supabase, holds the data',
+      'The OpenAPI file describes the backend API in one place',
+    ],
+    tools: ['Python', 'OpenAPI', 'Postgres', 'Docker'],
+  },
+];
+
+export const expertise = [
+  {
+    title: 'Test data and loading',
+    text: 'At Accenture I oversee test data and environments, including automated data loading and AI-assisted validation.',
+    chips: ['Test data management', 'Data loading', 'Postman', 'Data validation'],
+  },
+  {
+    title: 'Data structures and integration',
+    text: 'I have aligned database structures for microservices integration, and agreed baseline code tables that keep data consistent across domains.',
+    chips: ['SQL', 'Microservices', 'Code tables', 'Requirements'],
+  },
+  {
+    title: 'Learning now',
+    text: 'I am studying Azure data engineering and Power BI, alongside a Master of IT in Business.',
+    chips: ['Azure data engineering', 'Power BI'],
+  },
+];
+
+export const certifications = [
+  'Google Cloud Associate Data Practitioner',
+  'Azure Data Fundamentals (DP-900)',
+  'Azure AI Fundamentals (AI-900)',
+  'Power Platform Fundamentals (PL-900)',
+];
+
+export const history = [
+  { kind: 'work', when: 'December 2025 to present', title: 'Business Architecture Specialist', where: 'Accenture, Singapore',
+    text: 'Lead end-to-end functional testing for the Common Services domain, and oversee its test data and environments.' },
+  { kind: 'study', when: 'August 2025 to present', title: 'Master of IT in Business', where: 'Singapore Management University', text: '' },
+  { kind: 'work', when: 'June 2022 to December 2025', title: 'Business and Integration Architecture Senior Analyst', where: 'Accenture, Singapore',
+    text: 'Led test data management, loaded entity data for integration testing, and guided teams in building reusable automation scripts.' },
+  { kind: 'study', when: 'August 2019 to March 2022', title: 'BEng (Hons) Computer Engineering', where: 'National University of Singapore',
+    text: 'Specialised in the Internet of Things, with a second major in Innovation and Design.' },
+] as const;

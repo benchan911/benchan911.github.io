@@ -1,0 +1,782 @@
+[
+{
+"name": "Net migration",
+"reported": [
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217
+]
+},
+{
+"name": "Population, total",
+"reported": [
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217
+]
+},
+{
+"name": "Population growth (annual %)",
+"reported": [
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+216,
+217,
+217
+]
+},
+{
+"name": "Urban population growth (annual %)",
+"reported": [
+215,
+215,
+215,
+215,
+215,
+215,
+215,
+214,
+215,
+215
+]
+},
+{
+"name": "Terrestrial and marine protected areas (% of total territorial area)",
+"reported": [
+209,
+211,
+211,
+211,
+212,
+212,
+213,
+213,
+213,
+213
+]
+},
+{
+"name": "GDP (current US$)",
+"reported": [
+211,
+210,
+210,
+210,
+210,
+209,
+209,
+208,
+200,
+183
+]
+},
+{
+"name": "GDP growth (annual %)",
+"reported": [
+210,
+209,
+209,
+210,
+209,
+209,
+209,
+208,
+201,
+184
+]
+},
+{
+"name": "Inflation, GDP deflator (annual %)",
+"reported": [
+209,
+208,
+208,
+209,
+208,
+208,
+208,
+208,
+201,
+184
+]
+},
+{
+"name": "Merchandise trade (% of GDP)",
+"reported": [
+202,
+202,
+202,
+201,
+201,
+202,
+202,
+201,
+197,
+190
+]
+},
+{
+"name": "GNI per capita, Atlas method (current US$)",
+"reported": [
+200,
+199,
+200,
+200,
+201,
+200,
+200,
+200,
+195,
+179
+]
+},
+{
+"name": "GNI, Atlas method (current US$)",
+"reported": [
+200,
+199,
+200,
+200,
+201,
+200,
+200,
+200,
+195,
+179
+]
+},
+{
+"name": "Adolescent fertility rate (births per 1,000 women ages 15-19)",
+"reported": [
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+0
+]
+},
+{
+"name": "Fertility rate, total (births per woman)",
+"reported": [
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+0
+]
+},
+{
+"name": "Life expectancy at birth, total (years)",
+"reported": [
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+217,
+0
+]
+},
+{
+"name": "Industry (including construction), value added (% of GDP)",
+"reported": [
+204,
+203,
+203,
+202,
+202,
+200,
+199,
+197,
+187,
+154
+]
+},
+{
+"name": "GNI per capita, PPP (current international $)",
+"reported": [
+195,
+194,
+196,
+196,
+197,
+197,
+197,
+197,
+195,
+180
+]
+},
+{
+"name": "GNI, PPP (current international $)",
+"reported": [
+195,
+194,
+196,
+196,
+197,
+197,
+197,
+197,
+195,
+180
+]
+},
+{
+"name": "Agriculture, forestry, and fishing, value added (% of GDP)",
+"reported": [
+200,
+200,
+200,
+199,
+199,
+197,
+196,
+195,
+185,
+154
+]
+},
+{
+"name": "Personal remittances, received (current US$)",
+"reported": [
+201,
+201,
+201,
+201,
+201,
+201,
+201,
+201,
+201,
+106
+]
+},
+{
+"name": "Foreign direct investment, net inflows (BoP, current US$)",
+"reported": [
+197,
+197,
+197,
+197,
+196,
+195,
+196,
+195,
+194,
+110
+]
+},
+{
+"name": "Net barter terms of trade index (2015 = 100)",
+"reported": [
+206,
+206,
+206,
+206,
+205,
+205,
+205,
+201,
+201,
+0
+]
+},
+{
+"name": "Mobile cellular subscriptions (per 100 people)",
+"reported": [
+207,
+202,
+203,
+191,
+208,
+207,
+208,
+209,
+162,
+0
+]
+},
+{
+"name": "Exports of goods and services (% of GDP)",
+"reported": [
+186,
+185,
+185,
+184,
+182,
+182,
+181,
+181,
+169,
+136
+]
+},
+{
+"name": "Imports of goods and services (% of GDP)",
+"reported": [
+186,
+185,
+185,
+184,
+182,
+182,
+181,
+181,
+169,
+136
+]
+},
+{
+"name": "Mortality rate, under-5 (per 1,000 live births)",
+"reported": [
+196,
+196,
+196,
+196,
+196,
+196,
+196,
+196,
+196,
+0
+]
+},
+{
+"name": "Immunization, measles (% of children ages 12-23 months)",
+"reported": [
+193,
+193,
+193,
+193,
+193,
+193,
+193,
+193,
+193,
+0
+]
+},
+{
+"name": "Population density (people per sq. km of land area)",
+"reported": [
+216,
+216,
+216,
+216,
+216,
+216,
+216,
+210,
+0,
+0
+]
+},
+{
+"name": "Surface area (sq. km)",
+"reported": [
+216,
+216,
+216,
+216,
+216,
+216,
+216,
+210,
+0,
+0
+]
+},
+{
+"name": "Forest area (sq. km)",
+"reported": [
+214,
+214,
+214,
+214,
+214,
+214,
+214,
+210,
+0,
+0
+]
+},
+{
+"name": "Gross capital formation (% of GDP)",
+"reported": [
+177,
+176,
+175,
+174,
+173,
+173,
+173,
+171,
+164,
+130
+]
+},
+{
+"name": "High-technology exports (% of manufactured exports)",
+"reported": [
+163,
+164,
+166,
+164,
+163,
+161,
+163,
+155,
+147,
+21
+]
+},
+{
+"name": "School enrollment, primary (% gross)",
+"reported": [
+178,
+175,
+169,
+169,
+168,
+165,
+168,
+156,
+104,
+0
+]
+},
+{
+"name": "Military expenditure (% of GDP)",
+"reported": [
+150,
+151,
+151,
+153,
+150,
+150,
+151,
+149,
+148,
+0
+]
+},
+{
+"name": "Annual freshwater withdrawals, total (% of internal resources)",
+"reported": [
+177,
+177,
+177,
+177,
+177,
+177,
+177,
+0,
+0,
+0
+]
+},
+{
+"name": "Energy use (kg of oil equivalent per capita)",
+"reported": [
+149,
+149,
+149,
+149,
+149,
+149,
+149,
+149,
+41,
+0
+]
+},
+{
+"name": "Electric power consumption (kWh per capita)",
+"reported": [
+149,
+149,
+149,
+149,
+149,
+149,
+149,
+149,
+38,
+0
+]
+},
+{
+"name": "School enrollment, secondary (% gross)",
+"reported": [
+154,
+147,
+139,
+139,
+139,
+140,
+149,
+132,
+83,
+0
+]
+},
+{
+"name": "Revenue, excluding grants (% of GDP)",
+"reported": [
+147,
+145,
+145,
+139,
+138,
+136,
+125,
+111,
+87,
+2
+]
+},
+{
+"name": "Tax revenue (% of GDP)",
+"reported": [
+147,
+145,
+145,
+139,
+138,
+136,
+125,
+111,
+87,
+2
+]
+},
+{
+"name": "Primary completion rate, total (% of relevant age group)",
+"reported": [
+139,
+142,
+132,
+134,
+140,
+131,
+134,
+129,
+87,
+0
+]
+},
+{
+"name": "Prevalence of HIV, total (% of population ages 15-49)",
+"reported": [
+147,
+147,
+147,
+147,
+147,
+147,
+146,
+138,
+0,
+0
+]
+},
+{
+"name": "Net official development assistance and official aid received (current US$)",
+"reported": [
+140,
+140,
+140,
+137,
+137,
+137,
+140,
+136,
+0,
+0
+]
+},
+{
+"name": "External debt stocks, total (DOD, current US$)",
+"reported": [
+120,
+120,
+120,
+120,
+120,
+120,
+120,
+120,
+120,
+0
+]
+},
+{
+"name": "Total debt service (% of exports of goods, services and primary income)",
+"reported": [
+116,
+116,
+114,
+114,
+116,
+116,
+115,
+114,
+113,
+0
+]
+},
+{
+"name": "School enrollment, primary and secondary (gross), gender parity index (GPI)",
+"reported": [
+135,
+131,
+129,
+129,
+121,
+115,
+55,
+2,
+0,
+0
+]
+},
+{
+"name": "Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)",
+"reported": [
+86,
+83,
+78,
+94,
+78,
+68,
+77,
+61,
+24,
+2
+]
+},
+{
+"name": "Income share held by lowest 20%",
+"reported": [
+86,
+83,
+78,
+94,
+77,
+68,
+77,
+61,
+24,
+2
+]
+},
+{
+"name": "Births attended by skilled health staff (% of total)",
+"reported": [
+101,
+101,
+95,
+97,
+86,
+57,
+26,
+3,
+0,
+0
+]
+},
+{
+"name": "Poverty headcount ratio at national poverty lines (% of population)",
+"reported": [
+60,
+58,
+54,
+66,
+64,
+57,
+64,
+40,
+15,
+1
+]
+},
+{
+"name": "Domestic credit provided by financial sector (% of GDP)",
+"reported": [
+46,
+48,
+49,
+47,
+49,
+48,
+48,
+49,
+46,
+37
+]
+},
+{
+"name": "Prevalence of underweight, weight for age (% of children under 5)",
+"reported": [
+31,
+36,
+28,
+46,
+45,
+24,
+30,
+28,
+22,
+6
+]
+},
+{
+"name": "Contraceptive prevalence, any method (% of married women ages 15-49)",
+"reported": [
+30,
+33,
+28,
+40,
+28,
+19,
+18,
+22,
+9,
+1
+]
+}
+]
