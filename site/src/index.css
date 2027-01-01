@@ -45,6 +45,9 @@ section { padding-block: 80px; }
 
 @keyframes in { from { opacity: 0; transform: translateY(10px); } }
 
+.profile { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0 48px; }
+.profile p { grid-column: span 2; margin: 0; max-width: 820px; font-size: 20px; line-height: 1.6; }
+
 .filters, .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .filters { margin-bottom: 32px; }
 .filters button { min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 4px; background: none; }
@@ -125,6 +128,8 @@ footer h2 { margin-bottom: 14px; }
   .career { grid-template-columns: minmax(0, 560px); justify-content: center; }
 }
 @media (max-width: 760px) {
+  .profile { display: block; }
+  .profile p { font-size: 18px; }
   .graph button { padding-inline: 6px; font-size: 14px; white-space: nowrap; }
   .menu-button { display: block; }
   .nav-links { display: none; position: absolute; inset: 64px 0 auto; flex-direction: column; background: #1b0c36; padding: 0 12px 16px; }

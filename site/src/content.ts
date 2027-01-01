@@ -14,6 +14,7 @@ export const links = {
 };
 
 export const nav = [
+  ['Profile', 'profile'],
   ['Projects', 'projects'],
   ['Expertise', 'expertise'],
   ['Career', 'career'],
@@ -21,6 +22,9 @@ export const nav = [
 ] as const;
 
 export const role = 'Business Architecture Specialist, moving into data engineering';
+
+export const profile =
+  'Techno-functional Business Analyst with expertise in scoping and delivering scalable solutions across cloud and data-driven environments. Experienced in supporting cloud migration projects within co-existing architectures, ensuring alignment of data, systems, and testing strategies. Strong in building sustainable execution plans that improve efficiency, reduce risk, and enable consistent delivery across domains. Currently advancing capabilities in Azure Data Engineering and Power BI to bridge business strategy with data-driven insights.';
 
 export type Art = 'weather' | 'groups' | 'services';
 
