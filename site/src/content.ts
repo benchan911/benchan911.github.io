@@ -89,12 +89,29 @@ export const certifications = [
   'Power Platform Fundamentals (PL-900)',
 ];
 
-export const history = [
-  { kind: 'work', when: 'December 2025 to present', title: 'Business Architecture Specialist', where: 'Accenture, Singapore',
+export type Lane = 'work' | 'study' | 'projects';
+
+// Newest first, like `git log`. The lines are drawn in components/Timeline.tsx, which finds rows by id.
+export const history: { id: string; lanes: Lane[]; when: string; commit: string; title: string; where: string; text?: string }[] = [
+  { id: 'now', lanes: ['work', 'study'], when: 'Now', commit: 'git status: 2 branches open, no conflicts so far',
+    title: 'Working and studying in parallel', where: 'Accenture and Singapore Management University' },
+  { id: 'carepets', lanes: ['projects'], when: 'June 2026', commit: 'docs: explain the API so nobody has to ask',
+    title: 'CarePets API specification', where: 'Team project' },
+  { id: 'specialist', lanes: ['work'], when: 'December 2025', commit: 'feat: new role, same love of clean test data',
+    title: 'Business Architecture Specialist', where: 'Accenture, Singapore',
     text: 'Lead end-to-end functional testing for the Common Services domain, and oversee its test data and environments.' },
-  { kind: 'study', when: 'August 2025 to present', title: 'Master of IT in Business', where: 'Singapore Management University', text: '' },
-  { kind: 'work', when: 'June 2022 to December 2025', title: 'Business and Integration Architecture Senior Analyst', where: 'Accenture, Singapore',
+  { id: 'masters', lanes: ['study'], when: 'August 2025', commit: 'git switch -c masters',
+    title: 'Started a Master of IT in Business', where: 'Singapore Management University' },
+  { id: 'accenture', lanes: ['work'], when: 'June 2022', commit: 'merge: study into work',
+    title: 'Business and Integration Architecture Senior Analyst', where: 'Accenture, Singapore',
     text: 'Led test data management, loaded entity data for integration testing, and guided teams in building reusable automation scripts.' },
-  { kind: 'study', when: 'August 2019 to March 2022', title: 'BEng (Hons) Computer Engineering', where: 'National University of Singapore',
+  { id: 'graduated', lanes: ['study'], when: 'March 2022', commit: 'release: v1.0, with honours',
+    title: 'Completed BEng (Hons) Computer Engineering', where: 'National University of Singapore',
     text: 'Specialised in the Internet of Things, with a second major in Innovation and Design.' },
-] as const;
+  { id: 'frenz', lanes: ['projects'], when: 'January 2022', commit: 'feat: make friends with k-means',
+    title: 'Fren-Z', where: 'Makerthon 2022' },
+  { id: 'weather', lanes: ['projects'], when: 'December 2020', commit: 'feat: predict rain, still forget umbrella',
+    title: 'Weather nowcasting', where: 'Team of four, National University of Singapore' },
+  { id: 'start', lanes: ['study'], when: 'August 2019', commit: 'git init',
+    title: 'Started Computer Engineering', where: 'National University of Singapore' },
+];
