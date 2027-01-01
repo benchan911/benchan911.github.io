@@ -1,6 +1,8 @@
 // All the words on the site live here.
 
+import accenture from './logos/accenture.svg';
 import azure from './logos/azure.svg';
+import claude from './logos/claude.svg';
 import googleCloud from './logos/google-cloud.svg';
 import microsoft from './logos/microsoft.svg';
 
@@ -48,6 +50,9 @@ export const expertise = [
 ];
 
 export const certifications = [
+  { name: 'Claude Certified Associate, Foundations', by: 'Anthropic, August 2026', logo: claude },
+  { name: 'AI Business Professional', by: 'Microsoft, June 2026', logo: microsoft },
+  { name: 'Reinvention with Agentic AI', by: 'Accenture, May 2026', logo: accenture },
   { name: 'Associate Data Practitioner', by: 'Google Cloud', logo: googleCloud },
   { name: 'Azure Data Fundamentals', by: 'Microsoft, DP-900', logo: azure },
   { name: 'Azure AI Fundamentals', by: 'Microsoft, AI-900', logo: azure },
