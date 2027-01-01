@@ -15,6 +15,16 @@ export const nav = [
   ['Contact', 'contact'],
 ] as const;
 
+// What the digital twin says. These are fixed replies, not AI.
+export const twin = {
+  hello: 'Hi, I’m Benjamin’s digital twin. Ask me something!',
+  answers: [
+    ['What do you do?', 'I’m a Business Architecture Specialist at Accenture. I lead functional testing and look after test data.'],
+    ['What are you studying?', 'A Master of IT in Business at SMU, plus Azure data engineering and Power BI.'],
+    ['How do I reach you?', `Email ${links.email}, or find me on LinkedIn.`],
+  ],
+};
+
 export type Art = 'weather' | 'groups' | 'services';
 
 export const projects: {
