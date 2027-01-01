@@ -5,6 +5,7 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: './',
   plugins: [react()],
+  server: { fs: { allow: ['..'] } }, // learning.json sits in the repository root
   build: {
     outDir: '..',
     emptyOutDir: false,

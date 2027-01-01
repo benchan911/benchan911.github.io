@@ -5,6 +5,7 @@ import Profile from './components/Profile';
 import Project from './components/Project';
 import Expertise from './components/Expertise';
 import Timeline from './components/Timeline';
+import Learning from './components/Learning';
 import Contact from './components/Contact';
 
 export type Mode = 'light' | 'dark';
@@ -39,6 +40,7 @@ export default function App() {
         <Project />
         <Expertise />
         <Timeline />
+        <Learning />
       </main>
       <Contact />
     </>

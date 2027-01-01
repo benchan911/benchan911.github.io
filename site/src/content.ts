@@ -18,6 +18,7 @@ export const nav = [
   ['Projects', 'projects'],
   ['Expertise', 'expertise'],
   ['Career', 'career'],
+  ['Learning', 'learning'],
   ['Contact', 'contact'],
 ] as const;
 
@@ -44,11 +45,6 @@ export const expertise = [
     title: 'Data structures and integration',
     text: 'I have aligned database structures for microservices integration, and agreed baseline code tables that keep data consistent across domains.',
     chips: ['SQL', 'Microservices', 'Code tables', 'Requirements'],
-  },
-  {
-    title: 'Learning now',
-    text: 'I am studying Azure data engineering and Power BI, alongside a Master of IT in Business.',
-    chips: ['Azure data engineering', 'Power BI'],
   },
 ];
 

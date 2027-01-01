@@ -67,7 +67,7 @@ section { padding-block: 80px; }
 @keyframes rain { from { transform: translate(4px, -12px); opacity: 0; } 50% { opacity: 1; } to { transform: translate(-4px, 12px); opacity: 0; } }
 
 .three { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px 48px; }
-.chips, .certs ul { list-style: none; margin: 0; padding: 0; }
+.chips, .learning, .certs ul { list-style: none; margin: 0; padding: 0; }
 .certs h3 { margin-bottom: 20px; }
 .certs ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px 24px; }
 .certs li { display: flex; align-items: center; gap: 14px; }
@@ -123,6 +123,13 @@ footer h2 { margin-bottom: 14px; }
 .icons svg { width: 28px; height: 28px; fill: currentColor; }
 .icons .outline { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .icons [role=status] { font-size: 15px; }
+
+.learning { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 16px; }
+.learning li { background: var(--panel); border-radius: 12px; padding: 20px 24px; }
+.learning p { margin: 0 0 4px; }
+.learning .muted { font-size: 15px; }
+.learning h3 { margin: 0; }
+.learning h3 + p { margin-top: 8px; }
 
 @media (max-width: 1000px) {
   .career { grid-template-columns: minmax(0, 560px); justify-content: center; }
