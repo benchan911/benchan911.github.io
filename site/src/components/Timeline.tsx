@@ -5,7 +5,7 @@ const LANES: [Lane, string][] = [['work', 'Work'], ['study', 'Study']];
 const DOT = 13; // distance from the top of a row to its dot
 const BEND = 40; // height of the curve where a line changes lane
 
-/** Career history drawn like a Git graph: newest at the top, one lane per kind of work. */
+/** Career drawn like a Git graph: newest at the top, one lane per kind of work. */
 export default function Timeline() {
   const list = useRef<HTMLOListElement>(null);
   const [rows, setRows] = useState<number[]>([]);
@@ -44,9 +44,9 @@ export default function Timeline() {
   const dim = (on: boolean) => (focus && !on ? ' dim' : '');
 
   return (
-    <section id="history">
+    <section id="career">
       <div className="wrap">
-        <h2>Career history</h2>
+        <h2>Career</h2>
         <div className="filters" role="group" aria-label="Highlight a branch">
           {LANES.map(([id, label]) => (
             <button key={id} className={id} aria-pressed={focus === id} onClick={() => setFocus(focus === id ? '' : id)}>

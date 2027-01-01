@@ -15,21 +15,11 @@ export const nav = [
   ['Pipeline', 'pipeline'],
   ['Projects', 'projects'],
   ['Expertise', 'expertise'],
-  ['History', 'history'],
+  ['Career', 'career'],
   ['Contact', 'contact'],
 ] as const;
 
 export const role = 'Business Architecture Specialist, moving into data engineering';
-
-// What the digital twin says. These are fixed replies, not AI.
-export const twin = {
-  hello: 'Hi, I’m Benjamin’s digital twin. Ask me something!',
-  answers: [
-    ['What do you do?', 'I’m a Business Architecture Specialist at Accenture. I lead functional testing and look after test data.'],
-    ['What are you studying?', 'A Master of IT in Business at SMU, plus Azure data engineering and Power BI.'],
-    ['How do I reach you?', `Email ${links.email}, or find me on LinkedIn.`],
-  ],
-};
 
 export type Art = 'weather' | 'groups' | 'services';
 
