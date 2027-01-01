@@ -105,13 +105,13 @@ th { position: sticky; top: 0; background: var(--panel); font-weight: 600; }
 .graph path, .graph circle, .graph li { transition: opacity .2s; }
 .graph .dim { opacity: .18; }
 .graph li.dim { opacity: .4; }
-.work { --lane: var(--on); } .study { --lane: var(--study); } .projects-lane { --lane: var(--ink); }
+.work { --lane: var(--on); } .study { --lane: var(--study); }
 .graph path, .graph circle { stroke: var(--lane); }
 .graph circle { fill: var(--lane); }
 .graph circle.open { fill: var(--bg); }
 .graph path { stroke-dasharray: 1; animation: draw 1.4s ease-out backwards; }
 @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-.graph ol { list-style: none; margin: 0; padding: 0 0 0 112px; }
+.graph ol { list-style: none; margin: 0; padding: 0 0 0 80px; }
 .graph li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 0 32px; padding-bottom: 36px; }
 .graph li > div { max-width: 700px; }
 .graph .when { font-weight: 500; margin: 0; }
@@ -144,7 +144,7 @@ footer h2 { margin-bottom: 14px; }
   .eco { display: none; }
   .num { padding-right: 14px; }
   td, th { padding-right: 8px; }
-  .graph ol { padding-left: 76px; }
+  .graph ol { padding-left: 60px; }
   .graph li { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, ::before, ::after { animation: none !important; transition: none !important; } }
