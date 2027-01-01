@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import Navigation from './components/Navigation';
 import Main from './components/Main';
-import Pipeline from './components/Pipeline';
 import Project from './components/Project';
 import Expertise from './components/Expertise';
 import Timeline from './components/Timeline';
@@ -35,7 +34,6 @@ export default function App() {
       <Navigation mode={mode} onModeChange={toggle} />
       <Main />
       <main>
-        <Pipeline />
         <Project />
         <Expertise />
         <Timeline />

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { career, now, type Lane } from '../content';
+import { career, type Lane } from '../content';
 
 const X: Record<Lane, number> = { work: 12, study: 68 };
 const ROW = 72; // matches the row height of .graph in index.css
@@ -13,11 +13,11 @@ const bend = (a: Lane, b: Lane, from: string, to: string) => {
   return `M${X[a]} ${y(from)}V${start}C${X[a]} ${start - 24} ${X[b]} ${end + 24} ${X[b]} ${end}`;
 };
 const PATHS: [Lane, string][] = [
-  ['study', bend('study', 'work', 'graduated', 'accenture')],
-  ['study', bend('work', 'study', 'accenture', 'masters')],
+  ['study', bend('study', 'work', 'graduated', 'analyst')],
+  ['study', bend('work', 'study', 'senior', 'masters')],
   ['study', `M${X.study} ${y('start')}V${y('graduated')}`],
   ['study', `M${X.study} ${y('masters')}V${NOW}`],
-  ['work', `M${X.work} ${y('accenture')}V${NOW}`],
+  ['work', `M${X.work} ${y('analyst')}V${NOW}`],
 ];
 
 /** One side of the chart: swipe, or use the arrows or the chart, to change entry. */
@@ -59,8 +59,7 @@ function Carousel({ lane, name, index, go }: { lane: Lane; name: string; index: 
             <p>{c.when}</p>
             <h4>{c.title}</h4>
             <p className="muted">{c.where}</p>
-            <code>{c.commit}</code>
-            {c.text && <p>{c.text}</p>}
+            {c.points && <ul>{c.points.map((point) => <li key={point}>{point}</li>)}</ul>}
           </div>
         ))}
       </div>
@@ -83,7 +82,6 @@ export default function Timeline() {
     <section id="career">
       <div className="wrap">
         <h2>Career</h2>
-        <p className="status">{now}</p>
         <div className="career">
           <Carousel lane="work" name="Work" index={at.work} go={go('work')} />
           <Chart at={at} pick={(c) => go(c.lane)(place(c))} place={place} />
@@ -111,7 +109,7 @@ function Chart({ at, pick, place }: { at: Record<Lane, number>; pick: (c: Entry)
       </svg>
       {career.map((c, i) => (
         <button key={c.id} className={c.lane} style={{ gridRow: i + 2 }} aria-pressed={on(c)} onClick={() => pick(c)}>
-          <strong>{c.label}</strong>{c.when}
+          <strong>{c.label}</strong>{c.since}
         </button>
       ))}
     </div>

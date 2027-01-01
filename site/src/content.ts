@@ -14,7 +14,6 @@ export const links = {
 };
 
 export const nav = [
-  ['Pipeline', 'pipeline'],
   ['Projects', 'projects'],
   ['Expertise', 'expertise'],
   ['Career', 'career'],
@@ -62,20 +61,34 @@ export const certifications = [
 
 export type Lane = 'work' | 'study';
 
-// Newest first, like `git log`. The lines are drawn in components/Timeline.tsx, which finds rows by id.
-export const now = 'git status: 2 branches open, no conflicts so far';
-export const career: { id: string; lane: Lane; when: string; label: string; commit: string; title: string; where: string; text?: string }[] = [
-  { id: 'specialist', lane: 'work', when: 'December 2025', label: 'Specialist', commit: 'feat: new role, same love of clean test data',
-    title: 'Business Architecture Specialist', where: 'Accenture, Singapore',
-    text: 'Lead end-to-end functional testing for the Common Services domain, and oversee its test data and environments.' },
-  { id: 'masters', lane: 'study', when: 'August 2025', label: 'Master’s', commit: 'git switch -c masters',
-    title: 'Started a Master of IT in Business', where: 'Singapore Management University' },
-  { id: 'accenture', lane: 'work', when: 'June 2022', label: 'Senior Analyst', commit: 'merge: study into work',
+// Newest first. The lines are drawn in components/Timeline.tsx, which finds entries by id.
+export const career: { id: string; lane: Lane; when: string; label: string; since: string; title: string; where: string; points?: string[] }[] = [
+  { id: 'specialist', lane: 'work', when: 'December 2025 to present', label: 'Specialist', since: 'December 2025',
+    title: 'Business Architecture Specialist, Engineering Management', where: 'Accenture, Singapore',
+    points: [
+      'Lead end-to-end test delivery for large-scale transformation programmes, across SIT, UAT and ORT',
+      'Track progress, risks, dependencies and quality metrics, so stakeholders can make informed release decisions',
+      'Automate reporting, and explore AI-enabled workflows with Azure DevOps data and Copilot',
+    ] },
+  { id: 'masters', lane: 'study', when: 'August 2025 to present', label: 'Master’s', since: 'August 2025',
+    title: 'Master of IT in Business', where: 'Singapore Management University' },
+  { id: 'senior', lane: 'work', when: 'December 2023 to November 2025', label: 'Senior Analyst', since: 'December 2023',
     title: 'Business and Integration Architecture Senior Analyst', where: 'Accenture, Singapore',
-    text: 'Led test data management, loaded entity data for integration testing, and guided teams in building reusable automation scripts.' },
-  { id: 'graduated', lane: 'study', when: 'March 2022', label: 'Graduated', commit: 'release: v1.0, with honours',
+    points: [
+      'Techno-functional Domain Test Lead, from November 2024',
+      'Test Governance and Business Data Analyst, March to October 2024',
+      'Data Governance and Techno-functional Business Analyst, January to March 2024',
+    ] },
+  { id: 'analyst', lane: 'work', when: 'July 2022 to November 2023', label: 'Analyst', since: 'July 2022',
+    title: 'Business and Integration Architecture Analyst', where: 'Accenture, Singapore',
+    points: [
+      'Managed how a new cloud system and a legacy system ran side by side, using data analysis to find gaps and risks early',
+      'Built reports on bug counts and test execution to support the Test Lead',
+      'Top performer in the SEA Core Analyst School, November 2022',
+    ] },
+  { id: 'graduated', lane: 'study', when: 'March 2022', label: 'Graduated', since: 'March 2022',
     title: 'Completed BEng (Hons) Computer Engineering', where: 'National University of Singapore',
-    text: 'Specialised in the Internet of Things, with a second major in Innovation and Design.' },
-  { id: 'start', lane: 'study', when: 'August 2019', label: 'First degree', commit: 'git init',
+    points: ['Specialised in the Internet of Things, with a second major in Innovation and Design'] },
+  { id: 'start', lane: 'study', when: 'August 2019', label: 'First degree', since: 'August 2019',
     title: 'Started Computer Engineering', where: 'National University of Singapore' },
 ];
