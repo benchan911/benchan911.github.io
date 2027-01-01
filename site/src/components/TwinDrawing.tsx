@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 
-const SKIN = '#f2c3a0', SHADE = '#dfa27f', HAIR = '#1b171c', SHIRT = '#66503f', DARK = '#4c3a2e', LIGHT = '#7b6250';
+const SKIN = '#f2c3a0', SHADE = '#dfa27f', HAIR = '#1b171c', SHIRT = '#241b33', DARK = '#150f20', LIGHT = '#3a2d52';
 
 /** Flat drawing of Benjamin, shown while the 3D model loads and where WebGL is missing. */
 export default function TwinDrawing({ talking }: { talking: string }) {
@@ -20,7 +20,7 @@ export default function TwinDrawing({ talking }: { talking: string }) {
   }, []);
 
   return (
-    <svg ref={svg} className="twin" viewBox="20 -20 380 380" role="img" aria-label="Illustration of Benjamin, smiling and waving, with short black hair and a brown polo shirt">
+    <svg ref={svg} className="twin" viewBox="20 -20 380 380" role="img" aria-label="Illustration of Benjamin, smiling and waving, with short black hair and a black polo shirt">
       {/* waving arm, behind the body */}
       <g className="wave">
         <path d="M330 330L358 232" stroke={SKIN} strokeWidth="32" strokeLinecap="round" />

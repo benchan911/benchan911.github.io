@@ -15,3 +15,6 @@ and in browsers without WebGL. Its replies are in `content.ts`.
 
 Structure and interactions adapted from [react-portfolio-template](https://github.com/yujisatojr/react-portfolio-template)
 by Yuji Sato, MIT licence (see `site/LICENSE-template`).
+
+The Microsoft, Azure and Google Cloud logos in `site/src/logos` belong to their owners and only mark the certifications
+they issued.

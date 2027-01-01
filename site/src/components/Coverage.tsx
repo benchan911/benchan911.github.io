@@ -3,8 +3,11 @@ import coverage from '../data/coverage.json';
 import { links } from '../content';
 
 const ECONOMIES = 217;
-const LOW = [8, 27, 110];
-const shade = (n: number) => `rgb(${LOW.map((v) => Math.round(v + ((255 - v) * n) / ECONOMIES)).join(',')})`;
+const SCALE = [[28, 12, 54], [124, 58, 237], [255, 255, 255]]; // none, half, every economy
+const shade = (n: number) => {
+  const t = (n / ECONOMIES) * 2, i = Math.min(1, Math.floor(t));
+  return `rgb(${SCALE[i].map((v, k) => Math.round(v + (SCALE[i + 1][k] - v) * (t - i))).join(',')})`;
+};
 
 /** Map of how many economies reported each indicator in each year. */
 export default function Coverage() {
@@ -51,7 +54,7 @@ export default function Coverage() {
       </div>
       <figcaption>
         Each column is a World Bank indicator and each row is a year. White means every economy reported a value and dark
-        blue means none did. There are 112,840 values in total. <a href={links.dataset}>See the data</a>
+        purple means none did. There are 112,840 values in total. <a href={links.dataset}>See the data</a>
       </figcaption>
     </figure>
   );

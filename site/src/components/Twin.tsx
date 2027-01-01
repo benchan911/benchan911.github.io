@@ -24,7 +24,7 @@ export default function Twin({ talking }: { talking: string }) {
     <div className="twin-stage">
       {!ready && <TwinDrawing talking={talking} />}
       <canvas ref={canvas} className={ready ? 'ready' : ''} role="img" aria-hidden={!ready}
-        aria-label="3D model of Benjamin, smiling and waving, with short black hair and a brown polo shirt. Drag to turn it." />
+        aria-label="3D model of Benjamin, smiling and waving, with short black hair and a black polo shirt. Drag to turn it." />
     </div>
   );
 }

@@ -16,7 +16,11 @@ export default function Expertise() {
         </div>
         <div className="certs">
           <h3>Certifications</h3>
-          <ul>{certifications.map((c) => <li key={c}>{c}</li>)}</ul>
+          <ul>
+            {certifications.map((c) => (
+              <li key={c.name}><img src={c.logo} alt="" /><div><strong>{c.name}</strong><span>{c.by}</span></div></li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

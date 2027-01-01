@@ -1,5 +1,9 @@
 // All the words on the site live here.
 
+import azure from './logos/azure.svg';
+import googleCloud from './logos/google-cloud.svg';
+import microsoft from './logos/microsoft.svg';
+
 export const links = {
   github: 'https://github.com/Benchan911',
   linkedin: 'https://www.linkedin.com/in/benjamin-b-chan/',
@@ -95,10 +99,10 @@ export const expertise = [
 ];
 
 export const certifications = [
-  'Google Cloud Associate Data Practitioner',
-  'Azure Data Fundamentals (DP-900)',
-  'Azure AI Fundamentals (AI-900)',
-  'Power Platform Fundamentals (PL-900)',
+  { name: 'Associate Data Practitioner', by: 'Google Cloud', logo: googleCloud },
+  { name: 'Azure Data Fundamentals', by: 'Microsoft, DP-900', logo: azure },
+  { name: 'Azure AI Fundamentals', by: 'Microsoft, AI-900', logo: azure },
+  { name: 'Power Platform Fundamentals', by: 'Microsoft, PL-900', logo: microsoft },
 ];
 
 export type Lane = 'work' | 'study';
