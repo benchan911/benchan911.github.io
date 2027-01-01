@@ -98,20 +98,19 @@ export const certifications = [
 export type Lane = 'work' | 'study';
 
 // Newest first, like `git log`. The lines are drawn in components/Timeline.tsx, which finds rows by id.
-export const history: { id: string; lanes: Lane[]; when: string; commit: string; title: string; where: string; text?: string }[] = [
-  { id: 'now', lanes: ['work', 'study'], when: 'Now', commit: 'git status: 2 branches open, no conflicts so far',
-    title: 'Working and studying in parallel', where: 'Accenture and Singapore Management University' },
-  { id: 'specialist', lanes: ['work'], when: 'December 2025', commit: 'feat: new role, same love of clean test data',
+export const now = 'git status: 2 branches open, no conflicts so far';
+export const career: { id: string; lane: Lane; when: string; label: string; commit: string; title: string; where: string; text?: string }[] = [
+  { id: 'specialist', lane: 'work', when: 'December 2025', label: 'Specialist', commit: 'feat: new role, same love of clean test data',
     title: 'Business Architecture Specialist', where: 'Accenture, Singapore',
     text: 'Lead end-to-end functional testing for the Common Services domain, and oversee its test data and environments.' },
-  { id: 'masters', lanes: ['study'], when: 'August 2025', commit: 'git switch -c masters',
+  { id: 'masters', lane: 'study', when: 'August 2025', label: 'Master’s', commit: 'git switch -c masters',
     title: 'Started a Master of IT in Business', where: 'Singapore Management University' },
-  { id: 'accenture', lanes: ['work'], when: 'June 2022', commit: 'merge: study into work',
+  { id: 'accenture', lane: 'work', when: 'June 2022', label: 'Senior Analyst', commit: 'merge: study into work',
     title: 'Business and Integration Architecture Senior Analyst', where: 'Accenture, Singapore',
     text: 'Led test data management, loaded entity data for integration testing, and guided teams in building reusable automation scripts.' },
-  { id: 'graduated', lanes: ['study'], when: 'March 2022', commit: 'release: v1.0, with honours',
+  { id: 'graduated', lane: 'study', when: 'March 2022', label: 'Graduated', commit: 'release: v1.0, with honours',
     title: 'Completed BEng (Hons) Computer Engineering', where: 'National University of Singapore',
     text: 'Specialised in the Internet of Things, with a second major in Innovation and Design.' },
-  { id: 'start', lanes: ['study'], when: 'August 2019', commit: 'git init',
+  { id: 'start', lane: 'study', when: 'August 2019', label: 'First degree', commit: 'git init',
     title: 'Started Computer Engineering', where: 'National University of Singapore' },
 ];
