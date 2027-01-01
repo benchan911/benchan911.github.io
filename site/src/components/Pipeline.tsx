@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import sample from '../data/sample.json';
+import Coverage from './Coverage';
 
 const YEARS = [2021, 2022, 2023, 2024];
 const show = (v: string) => (v === '..' ? v : Number(v).toLocaleString('en', { maximumFractionDigits: 2 }));
@@ -23,7 +24,14 @@ const stages = [
 export default function Pipeline() {
   const [stage, setStage] = useState(0);
   return (
-    <section id="pipeline" className="tint">
+    <>
+    <section id="pipeline" className="blue">
+      <div className="wrap">
+        <h2>30% of this World Bank data is missing</h2>
+        <Coverage />
+      </div>
+    </section>
+    <section className="tint">
       <div className="wrap">
         <div className="split-head">
           <h2>Next build: a World Bank data pipeline</h2>
@@ -72,5 +80,6 @@ export default function Pipeline() {
         </div>
       </div>
     </section>
+    </>
   );
 }

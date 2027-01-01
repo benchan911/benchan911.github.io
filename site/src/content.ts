@@ -15,6 +15,8 @@ export const nav = [
   ['Contact', 'contact'],
 ] as const;
 
+export const role = 'Business Architecture Specialist, moving into data engineering';
+
 // What the digital twin says. These are fixed replies, not AI.
 export const twin = {
   hello: 'Hi, I’m Benjamin’s digital twin. Ask me something!',

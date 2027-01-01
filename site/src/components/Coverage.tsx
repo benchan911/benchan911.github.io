@@ -50,8 +50,8 @@ export default function Coverage() {
         </label>
       </div>
       <figcaption>
-        Each column is a World Bank indicator. White means every economy reported a value and dark blue means none did.
-        Across all 112,840 values, 30% are missing. <a href={links.dataset}>See the data</a>
+        Each column is a World Bank indicator and each row is a year. White means every economy reported a value and dark
+        blue means none did. There are 112,840 values in total. <a href={links.dataset}>See the data</a>
       </figcaption>
     </figure>
   );

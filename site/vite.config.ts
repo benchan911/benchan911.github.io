@@ -8,6 +8,7 @@ export default defineConfig({
   build: {
     outDir: '..',
     emptyOutDir: false,
-    rollupOptions: { output: { entryFileNames: 'assets/site.js', assetFileNames: 'assets/site[extname]' } },
+    chunkSizeWarningLimit: 800,
+    rollupOptions: { output: { entryFileNames: 'assets/site.js', chunkFileNames: 'assets/[name].js', assetFileNames: 'assets/site[extname]' } },
   },
 });
