@@ -49,10 +49,11 @@ export const expertise = [
   },
 ];
 
+// Issuer, then the exam code where the certification has one.
 export const certifications = [
-  { name: 'Claude Certified Associate, Foundations', by: 'Anthropic, August 2026', logo: claude },
-  { name: 'AI Business Professional', by: 'Microsoft, June 2026', logo: microsoft },
-  { name: 'Reinvention with Agentic AI', by: 'Accenture, May 2026', logo: accenture },
+  { name: 'Claude Certified Associate, Foundations', by: 'Anthropic, CCAO-F', logo: claude },
+  { name: 'AI Business Professional', by: 'Microsoft, AB-730', logo: microsoft },
+  { name: 'Reinvention with Agentic AI', by: 'Accenture', logo: accenture },
   { name: 'Associate Data Practitioner', by: 'Google Cloud', logo: googleCloud },
   { name: 'Azure Data Fundamentals', by: 'Microsoft, DP-900', logo: azure },
   { name: 'Azure AI Fundamentals', by: 'Microsoft, AI-900', logo: azure },
