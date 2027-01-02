@@ -4,12 +4,10 @@ import type { Mode } from '../App';
 
 export default function Navigation({ mode, onModeChange }: { mode: Mode; onModeChange: () => void }) {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState('');
 
   useEffect(() => {
     const onScroll = () => {
-      setScrolled(scrollY > 40);
       const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
       const passed = nav.filter(([, id]) => document.getElementById(id)!.getBoundingClientRect().top < 160);
       setActive(atEnd ? nav[nav.length - 1][1] : passed.length ? passed[passed.length - 1][1] : '');
@@ -22,8 +20,8 @@ export default function Navigation({ mode, onModeChange }: { mode: Mode; onModeC
   }, []);
 
   return (
-    <nav className={`nav${scrolled || open ? ' solid' : ''}`} aria-label="Main">
-      <div className="wrap nav-row">
+    <nav className="nav" aria-label="Main">
+      <div className="nav-row">
         <a className="brand" href="#top" onClick={() => setOpen(false)}>Benjamin Chan</a>
         <div id="menu" className={`nav-links${open ? ' open' : ''}`}>
           {nav.map(([label, id]) => (
